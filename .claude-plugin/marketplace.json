@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "feature-research-marketplace",
+  "owner": {
+    "name": "newwohh"
+  },
+  "description": "Evidence-first feature research for Claude Code.",
+  "plugins": [
+    {
+      "name": "feature-research",
+      "source": "./plugins/feature-research",
+      "description": "Research product features across an app and its market."
+    }
+  ]
+}

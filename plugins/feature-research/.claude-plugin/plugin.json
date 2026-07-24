@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "feature-research",
+  "version": "1.0.0",
+  "description": "Evidence-first feature research for product decisions.",
+  "author": {
+    "name": "newwohh"
+  }
+}
