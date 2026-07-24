@@ -17,6 +17,20 @@ Then run:
 
 The agent inspects the current codebase, searches primary sources and user forums, cites evidence, then returns a concise decision brief.
 
+## Example requests
+
+```text
+/feature-research:research Does bulk export exist in our app and the leading analytics products? Target user: operations managers.
+```
+
+```text
+/feature-research:research Research whether team workspaces are table stakes for a B2B note-taking app. Compare user flows, pricing limits, and common complaints.
+```
+
+```text
+/feature-research:research Should we build saved-search alerts for recruiters? Inspect this repository first, then compare competitors and recommend the smallest validation.
+```
+
 ## Data and privacy
 
 This plugin contains Markdown instructions only. It has no analytics, MCP server, remote service, or data store. When invoked, Claude Code may access the workspace and tools you explicitly allow, such as web search. Do not provide secrets or personal data unless your configured tools and provider are approved to handle them.
